@@ -43,7 +43,7 @@ public class Book {
         return "Title: " + this.title + "\n"
                 + "Author: " + this.author + "\n"
                 + "Price: " + this.price +"\n"
-                + "Discount: " + this.discountPercentage;
+                + "Discount: " + String.format(" %.2f%%", this.discountPercentage);
         // TODO: Complete the rest of this method.
     }
 }
